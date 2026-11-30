@@ -2,11 +2,11 @@ name: "First Workflow for learning"
 on: workflow_dispatch
 
 jobs:
-     first-workflow:
-     runs-on:  ubuntu-latest
-    steps:
-      -name: first work flow setup
-      run: echo first work flow run
-      
-      -name: first github actions setup
-      run: echo first github actions work run  
+ first-workflow:
+   runs-on:  ubuntu-latest
+steps:
+      - name: first workflow setup
+       run: echo first workflow run
+       
+      - name: first github action setup
+        run: echo first github action work run  
