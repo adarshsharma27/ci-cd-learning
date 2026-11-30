@@ -4,9 +4,9 @@ on: workflow_dispatch
 jobs:
  first-workflow:
    runs-on:  ubuntu-latest
-steps:
+   steps:
       - name: first workflow setup
-       run: echo first workflow run
+        run: echo first workflow run
        
       - name: first github action setup
         run: echo first github action work run  
